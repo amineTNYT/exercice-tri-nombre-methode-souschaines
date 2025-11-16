@@ -33,5 +33,7 @@ donner nombre: 41532
 le nombre trié: 12345
 # methode 1
 <img width="1056" height="528" alt="image" src="https://github.com/user-attachments/assets/4023e910-f9d9-40da-ba88-5c8c81fe51be" />
+
+
 # methode 2
 <img width="1088" height="532" alt="Capture d’écran 2025-11-16 142229" src="https://github.com/user-attachments/assets/e1d6ea5d-3882-4598-85b2-18d8222fd9f2" />
