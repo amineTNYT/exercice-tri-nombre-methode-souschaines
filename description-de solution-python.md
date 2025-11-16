@@ -31,6 +31,4 @@ Affichage du résultat : Affiche le nombre avec ses chiffres triés
 # example:
 donner nombre: 41532
 le nombre trié: 12345
-<img width="1066" height="612" alt="image" src="https://github.com/user-attachments/assets/dd6b2c67-6b4a-4d21-aa7a-2de33624c2aa" />
-<img width="1091" height="525" alt="image" src="https://github.com/user-attachments/assets/1fc79532-3ed2-4e7c-ae2c-bb36900b063d" />
-
+<img width="1088" height="532" alt="Capture d’écran 2025-11-16 142229" src="https://github.com/user-attachments/assets/e1d6ea5d-3882-4598-85b2-18d8222fd9f2" />
